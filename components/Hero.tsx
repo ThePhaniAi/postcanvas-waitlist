@@ -19,7 +19,7 @@ export default function Hero() {
 
   return (
     <div className="flex flex-col items-center text-center max-w-xl w-full px-4">
-      <h1 className="text-4xl md:text-6xl font-bold mb-4 font-[family-name:var(--font-rubik-vinyl)]">
+      <h1 className="text-4xl md:text-6xl font-bold mb-4 font-(family-name:--font-rubik-vinyl)">
         PostCanvas
       </h1>
       <p className="text-gray-500 mb-8">
@@ -46,6 +46,18 @@ export default function Hero() {
       {status && status !== "success" && status !== "loading" && (
         <p className="mt-3 text-red-500">{status}</p>
       )}
+
+      <div className="w-full mt-8 rounded-xl overflow-hidden">
+        <video
+          className="w-full h-auto"
+          autoPlay
+          muted
+          controls
+        >
+          <source src="/demo.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
     </div>
   );
 }
